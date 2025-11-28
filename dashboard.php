@@ -65,7 +65,7 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <a href="#" class="nav-icon">
                     <i class="fas fa-paper-plane"></i>
                 </a>
-                <a href="crud/create.php" class="nav-icon">
+                <a href="#" class="nav-icon">
                     <i class="fas fa-plus-square"></i>
                 </a>
                 <a href="#" class="nav-icon">
@@ -77,9 +77,9 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <div class="user-avatar nav-icon">
                     <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'image2.jpg'; ?>" 
                          alt="Profile" 
-                         onerror="this.src='thumbnail.png'">
+                         onerror="this.src='image2.jpg'">
                     <div class="dropdown-menu">
-                        <a href="crud/index.php">
+                        <a href="#">
                             <i class="fas fa-user"></i>
                             Profile
                         </a>
@@ -111,7 +111,7 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     <div class="stories">
                         <div class="story your-story">
                             <div class="story-avatar">
-                                <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'default-avatar.jpg'; ?>" 
+                                <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'image2.jpg'; ?>" 
                                      alt="Your story"
                                      onerror="this.src='image2.jpg'">
                                 <div class="add-story">+</div>
@@ -122,25 +122,25 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <!-- Sample Stories -->
                         <div class="story">
                             <div class="story-avatar">
-                                <img src="thumbnail.png" alt="Story 1">
+                                <img src="screenshot\OIP (2).jpeg" alt="Story 1">
                             </div>
                             <span>jessica_22</span>
                         </div>
                         <div class="story">
                             <div class="story-avatar">
-                                <img src="thumbnail.png" alt="Story 2">
+                                <img src="screenshot\OIP (3).jpeg" alt="Story 2">
                             </div>
                             <span>mike_tyson</span>
                         </div>
                         <div class="story">
                             <div class="story-avatar">
-                                <img src="thumbnail.png" alt="Story 3">
+                                <img src="screenshot\OIP (4).jpeg" alt="Story 3">
                             </div>
                             <span>sarah_j</span>
                         </div>
                         <div class="story">
                             <div class="story-avatar">
-                                <img src="thumbnail.png" alt="Story 4">
+                                <img src="screenshot\OIP (6).jpeg" alt="Story 4">
                             </div>
                             <span>david_m</span>
                         </div>
@@ -154,9 +154,9 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                             <div class="post-card">
                                 <div class="post-header">
                                     <div class="post-user">
-                                        <img src="assets/images/<?php echo $post['profile_picture'] ?? 'thumbnail.png'; ?>" 
+                                        <img src="assets/images/<?php echo $post['profile_picture'] ?? 'screenshot\OIF.jpeg'; ?>" 
                                              alt="<?php echo htmlspecialchars($post['username']); ?>"
-                                             onerror="this.src='thumbnail.png'">
+                                             onerror="this.src='screenshot\OIF.jpeg'">
                                         <span><?php echo htmlspecialchars($post['username']); ?></span>
                                     </div>
                                     <button class="post-options">
@@ -227,10 +227,9 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <?php endforeach; ?>
                     <?php else: ?>
                         <div class="no-posts">
-                            <i class="fas fa-images"></i>
-                            <h3>No Posts Yet</h3>
-                            <p>When people you follow share photos and videos, they'll appear here.</p>
-                            <a href="crud/create.php" class="btn btn-primary">Share Your First Post</a>
+                    
+                            <img src="image2.jpg" width="500cm" height="500cm" style="margin-top:-2cm; margin-left:-2cm" alt="">
+                        
                         </div>
                     <?php endif; ?>
                 </div>
@@ -241,15 +240,15 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <!-- Profile Card -->
                 <div class="profile-card">
                     <div class="profile-header">
-                        <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'thumbnail.png'; ?>" 
+                        <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'image2.jpg'; ?>" 
                              alt="<?php echo $_SESSION['full_name']; ?>"
-                             onerror="this.src='thumbnail.png'">
+                             onerror="this.src='image2.jpg'">
                         <div class="profile-info">
                             <strong><?php echo $_SESSION['username']; ?></strong>
                             <span><?php echo $_SESSION['full_name']; ?></span>
                         </div>
                     </div>
-                    <a href="crud/index.php" class="switch-btn">Switch</a>
+                    <a href="#" class="switch-btn">Switch</a>
                 </div>
 
                 <!-- Suggestions -->
@@ -261,7 +260,7 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     
                     <div class="suggestion">
                         <div class="suggestion-user">
-                            <img src="thumbnail.png" alt="Suggested user">
+                            <img src="screenshot\OIP (1).jpeg" alt="Suggested user">
                             <div class="suggestion-info">
                                 <strong>emma_watson</strong>
                                 <span>Suggested for you</span>
@@ -272,7 +271,7 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     
                     <div class="suggestion">
                         <div class="suggestion-user">
-                            <img src="thumbnail.png" alt="Suggested user">
+                            <img src="screenshot\OIP.jpeg" alt="Suggested user">
                             <div class="suggestion-info">
                                 <strong>john_doe</strong>
                                 <span>Followed by user123</span>
@@ -283,7 +282,7 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     
                     <div class="suggestion">
                         <div class="suggestion-user">
-                            <img src="thumbnail.png" alt="Suggested user">
+                            <img src="screenshot\thumbnail.png" alt="Suggested user">
                             <div class="suggestion-info">
                                 <strong>lisa_ray</strong>
                                 <span>New to Instagram</span>
@@ -345,10 +344,10 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
         <a href="#" class="mobile-nav-item">
             <i class="far fa-heart"></i>
         </a>
-        <a href="crud/index.php" class="mobile-nav-item">
-            <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'thumbnail.png'; ?>" 
+        <a href="#" class="mobile-nav-item">
+            <img src="assets/images/<?php echo $user_data['profile_picture'] ?? 'image2.jpg'; ?>" 
                  alt="Profile"
-                 onerror="this.src='thumbnail.png'">
+                 onerror="this.src='image2.jpg'">
         </a>
     </nav>
 
@@ -378,8 +377,4 @@ $sample_posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
 </body>
 </html>
 
-<!-- <style>
-    body{
-    background-color: black;
-}
-</style> -->
+ 
